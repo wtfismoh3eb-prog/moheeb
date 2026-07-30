@@ -1,0 +1,25 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "title": "Clarks Womens Kataleyna Rae",
+      "price": 70.8,
+      "oldPrice": 80.0,
+      "image": "https://placehold.co/600x400/eee/999?text=Product+1"
+    },
+    {
+      "id": 2,
+      "title": "Allegra K Women's Faux Fur Sandals",
+      "price": 48.0,
+      "oldPrice": 58.0,
+      "image": "https://placehold.co/600x400/eee/999?text=Product+2"
+    },
+    {
+      "id": 3,
+      "title": "GRAPENT Wide Leg Dress Pants",
+      "price": 37.2,
+      "oldPrice": 40.0,
+      "image": "https://placehold.co/600x400/eee/999?text=Product+3"
+    }
+  ]
+}
